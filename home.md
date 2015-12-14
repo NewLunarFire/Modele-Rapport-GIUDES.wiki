@@ -4,9 +4,9 @@ Le modèle de rapport sert à générer plus efficacement nos rapports d'APP. Po
 
 Vous pouvez aussi utiliser ou suggérer des bouts de code pour des fonctions spécifiques comme des tableaux, des figures ou des citations.
 
-[bibliographie](Bibliographie)
+[Bibliographie](../bibliographie)
 
-[figures-tableaux](Figures et Tableaux)
+[Figures et Tableaux](../figures-tableaux)
 
 # Références
 
